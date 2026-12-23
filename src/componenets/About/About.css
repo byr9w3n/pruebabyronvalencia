@@ -1,0 +1,129 @@
+.about {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #212529;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 40px 7%;
+  color: white;
+  overflow: hidden;
+}
+
+.about__content {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about__title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: left;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  color: #f5f5f5;
+}
+
+.about__description {
+  width: 100%;
+  max-width: 550px;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #929292;
+  margin-bottom: 20px;
+}
+
+.about__buttons {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about__name {
+  background-color: #7085b5;
+  color: white;
+  font-size: 1.3rem;
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 3px;
+  border-bottom: 3px solid #1266e9;
+}
+
+.about__cv {
+  color: white;
+  border: 1px solid white;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 0.8rem;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.about__login {
+  color: #0D6EFD;
+  border: 1px solid white;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 0.8rem;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+
+.about__cv:hover {
+  background-color: white;
+  color: #212529;
+}
+
+.about__figure {
+  width: 40%;
+  max-width: 300px;
+  aspect-ratio: 1 / 1;
+  background-color: #304256;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin: 0;
+}
+
+.about__image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    justify-content: center;
+    gap: 35px;
+    padding: 50px 20px;
+  }
+
+  .about__content {
+    width: 100%;
+  }
+
+  .about__title {
+    font-size: 1.6rem;
+  }
+
+  .about__description {
+    text-align: center;
+    font-size: 0.9rem;
+  }
+
+  .about__buttons {
+    justify-content: center;
+  }
+
+  .about__figure {
+    display: none;
+  }
+}
